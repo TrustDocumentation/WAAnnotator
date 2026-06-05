@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="app_name">WA Annotator</string>
-    <string name="title_note_detail">Edit Note</string>
-    <string name="accessibility_service_label">WA Annotator – Chat reader</string>
-    <string name="accessibility_service_description">Reads the name of the WhatsApp chat currently open so WA Annotator can show the correct note for that contact.</string>
-</resources>

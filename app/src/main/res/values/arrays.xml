@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="status_filter_items">
+        <item>All statuses</item>
+        <item>Waiting for Reply</item>
+        <item>Replied</item>
+        <item>Follow Up</item>
+        <item>In Progress</item>
+        <item>Completed</item>
+        <item>Urgent</item>
+        <item>On Hold</item>
+        <item>Archived</item>
+    </string-array>
+
+    <string-array name="priority_filter_items">
+        <item>All priorities</item>
+        <item>High</item>
+        <item>Medium</item>
+        <item>Low</item>
+    </string-array>
+</resources>

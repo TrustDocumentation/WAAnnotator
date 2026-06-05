@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.WAAnnotator" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">#25D366</item>
+        <item name="colorPrimaryDark">#1ebe5b</item>
+        <item name="colorAccent">#25D366</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:statusBarColor">#1ebe5b</item>
+    </style>
+</resources>
